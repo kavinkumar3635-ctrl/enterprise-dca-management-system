@@ -1,0 +1,44 @@
+/* ===== Member Buttons ===== */
+.member-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1.5px solid #c7d2fe;
+  background: #f1f5f9;
+  color: #1f2937;
+  font-weight: 600;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  transition:
+    background 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.2s ease,
+    border 0.25s ease;
+}
+
+/* 🔥 Hover effect */
+.member-btn:hover {
+  background: #e0e7ff;
+  border-color: #6366f1;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(99, 102, 241, 0.25);
+}
+
+/* 🔵 Active (selected) */
+.member-btn.active {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.45);
+  transform: translateY(-1px);
+}
+
+/* Click feedback */
+.member-btn:active {
+  transform: scale(0.97);
+}

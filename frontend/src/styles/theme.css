@@ -1,0 +1,55 @@
+/* === DASHBOARD GLOW CARD === */
+.glow-card {
+  background: linear-gradient(180deg, #020617, #020617);
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+
+  /* OUTER SOFT GLOW */
+  box-shadow:
+    0 0 0 1px rgba(59, 130, 246, 0.05),
+    0 8px 24px rgba(0, 0, 0, 0.6),
+    0 0 32px rgba(59, 130, 246, 0.12);
+
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+/* DARK THEME (default) */
+:root[data-theme="dark"] {
+  --bg-main: #020617;
+  --bg-card: #020617;
+  --text-primary: #e5e7eb;
+  --text-muted: #94a3b8;
+  --border-color: #1e293b;
+}
+:root {
+  --bg-main: #020617;
+  --bg-surface: #020617;
+  --border-color: #1e293b;
+  --text-primary: #e5e7eb;
+  --text-secondary: #94a3b8;
+}
+
+/* LIGHT THEME */
+[data-theme="light"] {
+  --bg-main: #f8fafc;
+  --bg-surface: #ffffff;
+  --border-color: #e5e7eb;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+}
+
+/* LIGHT THEME */
+:root[data-theme="light"] {
+  --bg-main: #f9fafb;
+  --bg-card: #ffffff;
+  --text-primary: #111827;
+  --text-muted: #6b7280;
+  --border-color: #e5e7eb;
+}
+
+/* HOVER ENHANCEMENT */
+.glow-card:hover {
+  box-shadow:
+    0 0 0 1px rgba(59, 130, 246, 0.15),
+    0 12px 32px rgba(0, 0, 0, 0.7),
+    0 0 48px rgba(59, 130, 246, 0.25);
+}
