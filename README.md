@@ -17,3 +17,5 @@ Open this repository as the Codex workspace. Use the [project skills](.agents/sk
 > $documentation Review my current diff. Explain why this approach fits, compare one alternative, name the downside and link the supporting code. Mark untested claims. Draft the PR description.
 
 Use $project-planner and $system-architect before coding, $learning-mentor and $debugging-mentor during practice, $test-engineer and $code-reviewer before pushing, and $interview-coach after a feature.
+
+[Browse all nine skills and example prompts](.agents/skills/README.md), including [Git publishing](.agents/skills/git-publisher/SKILL.md).
